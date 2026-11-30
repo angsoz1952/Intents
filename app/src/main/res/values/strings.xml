@@ -10,4 +10,7 @@
     <string name="choose_a_viewer">Choose a viewer</string>
     <string name="open_activity">Open activity</string>
     <string name="return_and_close">Return and close</string>
+    <string name="permissao_necessaria_para_continuar">Permissão necessária para continuar</string>
+    <string name="escolha_seu_navegador">Escolha seu navegador</string>
+
 </resources>
